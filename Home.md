@@ -12,6 +12,7 @@ Generic kernels for Android devices running GKI 2.0 (5.10+), with KernelSU and S
 ## Reference
 
 - [[Features]] — root implementations, SUSFS, networking, performance, and more
+- [[Configure a Build|configure-build]] — every Build Kernels run option, explained
 
 ## Main repository
 
