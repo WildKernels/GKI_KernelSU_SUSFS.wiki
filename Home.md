@@ -8,7 +8,6 @@ Generic kernels for Android devices running GKI 2.0 (5.10+), with KernelSU and S
 - [[Kernel Flasher|kernelflasher]] — upgrade with root, no PC needed
 - [[magiskboot]] — flash a pre-patched boot.img directly
 - [[Post Install|post-install]] — after flashing
-- [[Supported Devices|supported-devices]] — community-maintained device list
 
 ## Reference
 
